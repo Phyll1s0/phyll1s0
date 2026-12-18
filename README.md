@@ -11,7 +11,7 @@ Away from the keyboard: skiing, tennis, billiards, *Hollow Knight*, *CS2*, *Zenl
 > *By this thorny path, to the stars above.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25,111e38,30152b&amp;border_color=334155&amp;border_radius=10&amp;title_color=93c5fd&amp;text_color=f1f5f9&amp;icon_color=fb7185&amp;ring_color=60a5fa" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25,e8f2ff,ffeaf2&amp;border_color=dbeafe&amp;border_radius=10&amp;title_color=2563eb&amp;text_color=1e293b&amp;icon_color=f43f5e&amp;ring_color=3b82f6" />
-  <img alt="Hao Lou's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25,e8f2ff,ffeaf2&amp;border_color=dbeafe&amp;border_radius=10&amp;title_color=2563eb&amp;text_color=1e293b&amp;icon_color=f43f5e&amp;ring_color=3b82f6" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25%2C111e38%2C30152b&amp;border_color=334155&amp;border_radius=10&amp;title_color=93c5fd&amp;text_color=f1f5f9&amp;icon_color=fb7185&amp;ring_color=60a5fa" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25%2Ce8f2ff%2Cffeaf2&amp;border_color=dbeafe&amp;border_radius=10&amp;title_color=2563eb&amp;text_color=1e293b&amp;icon_color=f43f5e&amp;ring_color=3b82f6" />
+  <img alt="Hao Lou's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=25%2Ce8f2ff%2Cffeaf2&amp;border_color=dbeafe&amp;border_radius=10&amp;title_color=2563eb&amp;text_color=1e293b&amp;icon_color=f43f5e&amp;ring_color=3b82f6" />
 </picture>

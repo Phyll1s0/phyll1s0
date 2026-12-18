@@ -1,62 +1,17 @@
-# Hi, I'm **Hao Lou** 👋
+# Hao Lou
 
-> *also known as **phyll1s0***
+[Website](https://phyll1s0.com) · [Research](https://phyll1s0.com/research) · [Projects](https://phyll1s0.com/projects) · [X](https://x.com/louhao088) · [Email](mailto:louhao088@gmail.com)
 
-CS Student at **Shanghai Jiao Tong University** | Innovation Enthusiast 
+I'm a Computer Science undergraduate in the [ACM Honors Class](https://acm.sjtu.edu.cn/) at **Shanghai Jiao Tong University**, doing research with [Prof. Yu Feng](https://yufenguofr.github.io/) on **AI systems**, **hardware/software co-design**, and **embodied intelligence**. Recent preprints include [**Harness4D**](https://arxiv.org/abs/2612.08678) (agentic monocular 4D Real2Sim) and [**Dubot**](https://arxiv.org/abs/2611.30177) (VLA–MPC co-location on mobile GPUs).
 
----
+Outside research, I build compilers, local-first tools, and small games—from a [C++20 Rust compiler](https://github.com/Phyll1s0/Simple_Rust_Compiler) targeting LLVM IR and [PaperLens](https://github.com/Phyll1s0/PaperLens) to Godot projects like [Ski Knight](https://github.com/Phyll1s0/SKI-KNIGHT) and [ECHO](https://github.com/Phyll1s0/echo).
 
-## 🚀 About Me
+Away from the keyboard: skiing, tennis, billiards, *Hollow Knight*, *CS2*, *Zenless Zone Zero*, music, films, and philosophy.
 
-I'm deeply passionate about **exploring innovative technologies** and **building creative projects** that push boundaries.
+> *By this thorny path, to the stars above.*
 
-- 🔭 Currently tinkering with modern full-stack architectures & AI-powered applications
-- 🌱 Always chasing the excitement of making something work for the first time
-- 💡 Believe great software comes from the intersection of **technical depth** and **creative thinking**
-
----
-
-## 🛠️ Tech Stack
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godot-engine&logoColor=white)
-
----
-
-## 🎮 Life & Interests
-
-**Sports:** ⛷️ Skiing | 🎾 Tennis | 🎱 Billiards
-
-**Gaming:** 🎮 Zenless Zone Zero | Hollow Knight | CS2
-
-**Other:** 🎵 Music | 🎬 Movies | 🎤 Singing | 📚 Philosophy | ✈️ Traveling | 📈 Investment
-
-> *Always chasing that balance between building things and living life.*
-
----
-
-## 🔗 Connect with Me
-
-[![Website](https://img.shields.io/badge/Website-Phyll1s0.com-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://phyll1s0.com/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Phyll1s0-181717?style=flat&logo=github&logoColor=white)](https://github.com/Phyll1s0)
-
-[![X](https://img.shields.io/badge/X-@louhao088-000000?style=flat&logo=x&logoColor=white)](https://x.com/louhao088)
-
-[![Email](https://img.shields.io/badge/Email-louhao088%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:louhao088@gmail.com)
-
----
-
-## 📊 GitHub Stats
-
-![phyll1s0's GitHub stats](https://github-stats-extended.vercel.app/api?username=Phyll1s0&show_icons=true&theme=dracula)
-
----
-
-**By this thorny path, to the stars above.**
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=00000000&amp;border_color=30363d&amp;border_radius=6&amp;title_color=e6edf3&amp;text_color=c9d1d9&amp;icon_color=8b949e&amp;ring_color=e6edf3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=00000000&amp;border_color=d0d7de&amp;border_radius=6&amp;title_color=1f2328&amp;text_color=24292f&amp;icon_color=57606a&amp;ring_color=1f2328" />
+  <img alt="Hao Lou's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Phyll1s0&amp;show_icons=true&amp;hide_title=true&amp;bg_color=00000000&amp;border_color=d0d7de&amp;border_radius=6&amp;title_color=1f2328&amp;text_color=24292f&amp;icon_color=57606a&amp;ring_color=1f2328" />
+</picture>
